@@ -83,7 +83,6 @@ I'm an **Electronics and Communication Engineering** graduate from **VIT Vellore
   <img src="https://raw.githubusercontent.com/GouriParvathy123/GouriParvathy123/output/activity-graph.svg" width="95%"/>
 </p>
 
-
 ### 📊 GitHub Stats
 
 <p align="center">
